@@ -1287,7 +1287,7 @@ def process_video(video_bytes, filename, is_front_camera=False):
     from rtmlib import BodyWithFeet, Wholebody, draw_skeleton
 
     base_key = filename.rsplit('.', 1)[0]
-    output_bucket = "sagemaker-processed-videos-677276086793"
+    output_bucket = "---------------"
     output_prefix = f"{base_key}/analysis"
 
     with tempfile.NamedTemporaryFile(suffix='.mp4', delete=False) as temp_file:
